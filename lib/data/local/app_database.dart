@@ -1,3 +1,4 @@
+import 'package:flutter/foundation.dart';
 import 'package:path/path.dart' as path;
 import 'package:sqflite/sqflite.dart';
 
@@ -19,8 +20,14 @@ class AppDatabase {
   }
 
   Future<Database> _buka() async {
-    final folder = await getDatabasesPath();
-    final lokasi = path.join(folder, namaBasisData);
+    // Di web, nama berkas langsung dipakai. Tidak ada folder basis data.
+    final String lokasi;
+    if (kIsWeb) {
+      lokasi = namaBasisData;
+    } else {
+      final folder = await getDatabasesPath();
+      lokasi = path.join(folder, namaBasisData);
+    }
 
     return openDatabase(
       lokasi,
