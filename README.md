@@ -5,11 +5,11 @@ UAS Pemrograman Perangkat Bergerak, Politeknik Negeri Banyuwangi.
 
 | Item | Isi |
 | --- | --- |
-| Nama produk | `[NAMA PRODUK]` |
+| Nama produk | tugasin |
 | Pilihan produk | B. Pengelola Tugas Kuliah |
 | Kelas | TRPL 2C |
 | Kelompok | Kelompok 1 |
-| Repositori | `[URL REPO]` |
+| Repositori | https://github.com/adammarchelino/to_do_list_kelompok_1 |
 | Penyimpanan | SQLite lewat `sqflite`, berkas lokal |
 | Jaringan | Tidak ada. Semua fitur jalan di mode pesawat |
 
@@ -19,10 +19,10 @@ Aplikasi tidak memakai API, backend, login daring, atau sinkronisasi. Data disim
 
 | Nama | NIM | Area kerja |
 | --- | --- | --- |
-| Adam | `[NIM]` | `lib/main.dart`, `lib/app/`, `lib/viewmodels/`, README, `docs/`, konfigurasi repo |
-| Wildan | `[NIM]` | `lib/data/`, `test/persistensi_test.dart` |
-| Tri | `[NIM]` | `lib/ui/` |
-| Hasbi | `[NIM]` | `lib/models/`, `test/aturan_bisnis_test.dart`, uji manual |
+| Adam Marchelino | 362558302044 | `lib/main.dart`, `lib/app/`, `lib/viewmodels/`, README, `docs/`, konfigurasi repo |
+| Wildan Daffa Akmal Putra | 362558302098 | `lib/data/`, `test/persistensi_test.dart` |
+| Rizky Tri Anggara | 362558302096 | `lib/ui/` |
+| Muhammad Hasbiallah Habibi | 362558302135 | `lib/models/`, `test/aturan_bisnis_test.dart`, uji manual |
 
 Rincian peran dan jadwal ada di [`docs/pembagian-tugas-flutter.md`](docs/pembagian-tugas-flutter.md).
 

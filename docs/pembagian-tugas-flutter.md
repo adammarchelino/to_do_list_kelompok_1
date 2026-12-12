@@ -4,7 +4,7 @@ Dokumen kerja kelompok. Acuan wajib: lembar tugas **Tugas Kelompok Proyek Aplika
 
 | Item | Isi |
 | --- | --- |
-| Nama produk | `[NAMA PRODUK]` (usulan: Tenggat) |
+| Nama produk | tugasin |
 | Pilihan produk | **B. Pengelola Tugas Kuliah** |
 | Kelas | TRPL 2C |
 | Repositori | https://github.com/adammarchelino/to_do_list_kelompok_1 |
@@ -24,10 +24,10 @@ Seluruh fitur berjalan tanpa jaringan. Data disimpan di SQLite pada perangkat. T
 
 | Nama | NIM | Peran | Kontribusi spesifik |
 | --- | --- | --- | --- |
-| Adam | `[NIM]` | Ketua, arsitektur, integrasi | Inisialisasi repo, kerangka MVVM, setup Provider, ViewModel, review dan merge PR, diagram arsitektur, README, video, pengumpulan berkas |
-| Wildan | `[NIM]` | Lapisan data | Skema SQLite dua tabel berelasi, foreign key dan integritas hapus, repository CRUD, query filter, data contoh, tes persistensi |
-| Tri | `[NIM]` | Antarmuka | Layar daftar tugas, layar mata kuliah, form tambah dan ubah, pencarian, filter, validasi, konfirmasi hapus, state kosong dan galat, navigasi |
-| Hasbi | `[NIM]` | Aturan bisnis dan mutu | Model domain, aturan tenggat dan status, tes aturan bisnis, catatan uji manual, skenario demo, pendampingan QA |
+| Adam Marchelino | 362558302044 | Ketua, arsitektur, integrasi | Inisialisasi repo, kerangka MVVM, setup Provider, ViewModel, review dan merge PR, diagram arsitektur, README, video, pengumpulan berkas |
+| Wildan Daffa Akmal Putra | 362558302098 | Lapisan data | Skema SQLite dua tabel berelasi, foreign key dan integritas hapus, repository CRUD, query filter, data contoh, tes persistensi |
+| Rizky Tri Anggara | 362558302096 | Antarmuka | Layar daftar tugas, layar mata kuliah, form tambah dan ubah, pencarian, filter, validasi, konfirmasi hapus, state kosong dan galat, navigasi |
+| Muhammad Hasbiallah Habibi | 362558302135 | Aturan bisnis dan mutu | Model domain, aturan tenggat dan status, tes aturan bisnis, catatan uji manual, skenario demo, pendampingan QA |
 
 Pembagian ini mengikuti rubrik: setiap aspek penilaian punya satu penanggung jawab, bukan dibagi rata tanpa pemilik.
 

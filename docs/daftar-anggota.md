@@ -10,17 +10,17 @@ Berkas pengumpulan nomor 1. Pemilik: Adam.
 | Kelompok | Kelompok 1 |
 | Kelas | TRPL 2C |
 | Pilihan produk | B. Pengelola Tugas Kuliah |
-| Nama produk | `[NAMA PRODUK]` |
-| Repositori | `[URL REPO]` |
+| Nama produk | tugasin |
+| Repositori | https://github.com/adammarchelino/to_do_list_kelompok_1 |
 
 ## Anggota dan kontribusi
 
 | No | Nama lengkap | NIM | Peran | Kontribusi spesifik |
 | --- | --- | --- | --- | --- |
-| 1 | Adam | `[NIM]` | Ketua, arsitektur, integrasi | Inisialisasi repo, kerangka MVVM, setup Provider, ViewModel, review dan merge PR, diagram arsitektur, README, skrip dan edit video, pengumpulan berkas |
-| 2 | Wildan | `[NIM]` | Lapisan data | Skema SQLite dua tabel berelasi, foreign key dan integritas hapus, repository CRUD, query filter, data contoh, tes persistensi |
-| 3 | Tri | `[NIM]` | Antarmuka | Layar daftar tugas, layar mata kuliah, form tambah dan ubah, pencarian, filter, validasi, konfirmasi hapus, state kosong dan galat, navigasi |
-| 4 | Hasbi | `[NIM]` | Aturan bisnis dan mutu | Model domain, aturan tenggat dan status, tes aturan bisnis, catatan uji manual, skenario demo |
+| 1 | Adam Marchelino | 362558302044 | Ketua, arsitektur, integrasi | Inisialisasi repo, kerangka MVVM, setup Provider, ViewModel, review dan merge PR, diagram arsitektur, README, skrip dan edit video, pengumpulan berkas |
+| 2 | Wildan Daffa Akmal Putra | 362558302098 | Lapisan data | Skema SQLite dua tabel berelasi, foreign key dan integritas hapus, repository CRUD, query filter, data contoh, tes persistensi |
+| 3 | Rizky Tri Anggara | 362558302096 | Antarmuka | Layar daftar tugas, layar mata kuliah, form tambah dan ubah, pencarian, filter, validasi, konfirmasi hapus, state kosong dan galat, navigasi |
+| 4 | Muhammad Hasbiallah Habibi | 362558302135 | Aturan bisnis dan mutu | Model domain, aturan tenggat dan status, tes aturan bisnis, catatan uji manual, skenario demo |
 
 ## Berkas yang dikumpulkan
 

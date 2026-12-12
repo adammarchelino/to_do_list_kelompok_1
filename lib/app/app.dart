@@ -13,7 +13,7 @@ class AplikasiTenggat extends StatelessWidget {
     return ChangeNotifierProvider<TugasViewModel>(
       create: (_) => TugasViewModel()..muat(),
       child: MaterialApp(
-        title: 'Tenggat',
+        title: 'Tugasin',
         debugShowCheckedModeBanner: false,
         theme: ThemeData(
           colorSchemeSeed: const Color(0xFF2F6F4E),
