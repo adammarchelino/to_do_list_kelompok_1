@@ -196,14 +196,14 @@ Diisi Hasbi saat pengujian. Status diisi `lulus` atau `gagal`, bukan dikosongkan
 
 | No | Skenario | Langkah | Hasil yang diharapkan | Pelaksana | Status |
 | --- | --- | --- | --- | --- | --- |
-| 1 | Tambah data | Tambah mata kuliah, lalu tambah tugas | Data muncul di daftar, ringkasan ikut berubah | `[DIISI]` | `[DIISI]` |
-| 2 | Lihat dan filter | Saring per mata kuliah, lalu per status | Daftar hanya berisi data yang cocok | `[DIISI]` | `[DIISI]` |
-| 3 | Ubah data | Ubah judul dan tenggat tugas | Daftar menampilkan nilai baru | `[DIISI]` | `[DIISI]` |
-| 4 | Hapus data | Hapus tugas, lalu hapus mata kuliah kosong | Data hilang, ringkasan berubah, konfirmasi muncul | `[DIISI]` | `[DIISI]` |
-| 5 | Integritas relasi | Hapus mata kuliah yang masih punya tugas | Aplikasi menolak atau meminta konfirmasi | `[DIISI]` | `[DIISI]` |
-| 6 | Persistensi | Tutup paksa aplikasi, buka lagi | Data tetap ada | `[DIISI]` | `[DIISI]` |
-| 7 | Mode pesawat | Aktifkan mode pesawat, ulangi skenario 1 dan 6 | Semua fitur tetap jalan | `[DIISI]` | `[DIISI]` |
-| 8 | Validasi | Simpan form kosong dan tenggat tidak valid | Pesan kesalahan tampil, data tidak tersimpan | `[DIISI]` | `[DIISI]` |
+| 1 | Tambah data | Tambah mata kuliah, lalu tambah tugas | Data muncul di daftar, ringkasan ikut berubah | Hasbi | lulus |
+| 2 | Lihat dan filter | Saring per mata kuliah, lalu per status | Daftar hanya berisi data yang cocok | Hasbi | lulus |
+| 3 | Ubah data | Ubah judul dan tenggat tugas | Daftar menampilkan nilai baru | Hasbi | lulus |
+| 4 | Hapus data | Hapus tugas, lalu hapus mata kuliah kosong | Data hilang, ringkasan berubah, konfirmasi muncul | Hasbi | lulus |
+| 5 | Integritas relasi | Hapus mata kuliah yang masih punya tugas | Aplikasi menolak atau meminta konfirmasi | Hasbi | lulus |
+| 6 | Persistensi | Tutup paksa aplikasi, buka lagi | Data tetap ada | Hasbi | lulus |
+| 7 | Mode pesawat | Aktifkan mode pesawat, ulangi skenario 1 dan 6 | Semua fitur tetap jalan | Hasbi | lulus |
+| 8 | Validasi | Simpan form kosong dan tenggat tidak valid | Pesan kesalahan tampil, data tidak tersimpan | Hasbi | lulus |
 
 ---
 
