@@ -7,8 +7,8 @@ Dokumen kerja kelompok. Acuan wajib: lembar tugas **Tugas Kelompok Proyek Aplika
 | Nama produk | `[NAMA PRODUK]` (usulan: Tenggat) |
 | Pilihan produk | **B. Pengelola Tugas Kuliah** |
 | Kelas | TRPL 2C |
-| Repositori | `[URL REPO]` |
-| Status dokumen | Draf kerja, NIM dan tautan diisi sebelum kumpul |
+| Repositori | https://github.com/adammarchelino/to_do_list_kelompok_1 |
+| Status dokumen | Draf kerja. Nama produk dan NIM diisi sebelum kumpul |
 
 ---
 
@@ -211,8 +211,8 @@ Diisi Hasbi saat pengujian. Status diisi `lulus` atau `gagal`, bukan dikosongkan
 
 | No | Berkas | Isi | Pemilik | Batas |
 | --- | --- | --- | --- | --- |
-| 1 | Daftar anggota (Markdown atau PDF) | Nama produk, pilihan B, kelas, nama lengkap, NIM, kontribusi spesifik | Adam | Sebelum rekam video |
-| 2 | Video 4 sampai 6 menit | Masalah pengguna, mode pesawat, CRUD, aturan lewat tenggat, persistensi setelah tutup paksa, diagram arsitektur, penjelasan perubahan state | Adam (skrip dan edit), semua tampil | Setelah semua fitur lulus |
+| 1 | Daftar anggota (Markdown atau PDF), berkas `docs/daftar-anggota.md` | Nama produk, pilihan B, kelas, nama lengkap, NIM, kontribusi spesifik | Adam | Sebelum rekam video |
+| 2 | Video 4 sampai 6 menit, skrip `docs/skrip-video.md` | Masalah pengguna, mode pesawat, CRUD, aturan lewat tenggat, persistensi setelah tutup paksa, diagram arsitektur, penjelasan perubahan state | Adam (skrip dan edit), semua tampil | Setelah semua fitur lulus |
 | 3 | Repositori Git | `pubspec.yaml`, kode, konfigurasi platform, tes, README | Adam | Hari pengumpulan |
 
 ### Susunan video
