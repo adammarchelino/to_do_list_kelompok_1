@@ -23,7 +23,7 @@ Jangan sebut angka atau hasil tes yang belum benar-benar dijalankan.
 | 3 | 1:20 - 2:40 | Tambah mata kuliah, tambah tugas, lihat daftar, saring per mata kuliah, lalu saring per status | Tri |
 | 4 | 2:40 - 3:20 | Ubah judul dan tenggat satu tugas. Hapus satu tugas. Hapus mata kuliah yang masih punya tugas dan tunjukkan konfirmasi | Tri |
 | 5 | 3:20 - 4:00 | Aturan khusus: tugas lewat tenggat ditandai, tugas selesai tidak ditandai. Jelaskan bahwa tanda dihitung saat tampil, bukan disimpan | Hasbi |
-| 6 | 4:00 - 6:00 | Tutup paksa aplikasi, buka lagi, data tetap ada. Tunjukkan diagram arsitektur dan alur state setelah simpan. Tutup dengan hasil `flutter test` | Adam dan Wildan |
+| 6 | 4:00 - 6:00 | Tutup paksa aplikasi, buka lagi, data tetap ada. Tunjukkan diagram arsitektur dan alur state setelah simpan. Tutup dengan hasil `flutter test` | Adam |
 
 Total 6 menit. Bila kelebihan, potong bagian 1.
 

@@ -135,9 +135,9 @@ android/                        konfigurasi Android
 
 ## Kondisi fitur
 
-Sudah ada: kerangka MVVM, model, database SQLite dua tabel, repository CRUD, ViewModel dengan lima state, layar daftar tugas beserta ringkasan dan kartu tugas, dukungan web.
+Sudah ada: kerangka MVVM, model, database SQLite dua tabel, repository CRUD, ViewModel dengan lima state, layar daftar tugas beserta ringkasan dan kartu tugas, form tambah dan ubah tugas dan mata kuliah, layar mata kuliah, filter dan pencarian, dialog konfirmasi hapus, data contoh otomatis bila tabel kosong, dukungan web.
 
-Belum ada: form tambah dan ubah, layar mata kuliah, filter dan pencarian di layar, dialog konfirmasi hapus, dua berkas tes. Ketiganya milik Tri, Wildan, dan Hasbi sesuai pembagian di atas.
+Belum ada: dua berkas tes (`test/aturan_bisnis_test.dart`, `test/persistensi_test.dart`) dan uji manual. Milik Hasbi dan Wildan.
 
 ## Dokumen
 
