@@ -15,8 +15,8 @@ class TugasViewModel extends ChangeNotifier {
   TugasViewModel({
     TugasRepository? tugasRepository,
     MataKuliahRepository? mataKuliahRepository,
-  })  : _tugas = tugasRepository ?? TugasRepository(),
-        _mataKuliah = mataKuliahRepository ?? MataKuliahRepository();
+  }) : _tugas = tugasRepository ?? TugasRepository(),
+       _mataKuliah = mataKuliahRepository ?? MataKuliahRepository();
 
   final TugasRepository _tugas;
   final MataKuliahRepository _mataKuliah;
@@ -122,6 +122,54 @@ class TugasViewModel extends ChangeNotifier {
     } on Object {
       status = StatusMuat.gagal;
       pesan = 'Tugas gagal dihapus. Coba lagi.';
+      notifyListeners();
+      return false;
+    }
+  }
+
+  Future<bool> simpanMataKuliah({
+    int? id,
+    required String nama,
+    String? kode,
+  }) async {
+    final namaBersih = nama.trim();
+
+    if (namaBersih.isEmpty) {
+      pesan = 'Nama mata kuliah tidak boleh kosong.';
+      notifyListeners();
+      return false;
+    }
+
+    status = StatusMuat.memuat;
+    pesan = null;
+    notifyListeners();
+
+    try {
+      final mataKuliah = MataKuliah(
+        id: id,
+        nama: namaBersih,
+        kode: kode,
+        dibuatPada: id == null
+            ? DateTime.now()
+            : daftarMataKuliah.firstWhere((item) => item.id == id).dibuatPada,
+      );
+
+      if (id == null) {
+        await _mataKuliah.tambah(mataKuliah);
+      } else {
+        await _mataKuliah.ubah(mataKuliah);
+      }
+
+      await muat();
+      return true;
+    } on NamaMataKuliahGanda catch (galat) {
+      status = StatusMuat.gagal;
+      pesan = galat.toString();
+      notifyListeners();
+      return false;
+    } on Object {
+      status = StatusMuat.gagal;
+      pesan = 'Mata kuliah gagal disimpan. Coba lagi.';
       notifyListeners();
       return false;
     }
