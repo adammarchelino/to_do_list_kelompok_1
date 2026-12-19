@@ -29,7 +29,6 @@ Seluruh fitur berjalan tanpa jaringan. Data disimpan di SQLite pada perangkat. T
 | Rizky Tri Anggara | 362558302096 | Antarmuka | Layar daftar tugas, layar mata kuliah, form tambah dan ubah, pencarian, filter, validasi, konfirmasi hapus, state kosong dan galat, navigasi |
 | Muhammad Hasbiallah Habibi | 362558302135 | Aturan bisnis dan mutu | Model domain, aturan tenggat dan status, tes aturan bisnis, catatan uji manual, skenario demo, pendampingan QA |
 
-Pembagian ini mengikuti rubrik: setiap aspek penilaian punya satu penanggung jawab, bukan dibagi rata tanpa pemilik.
 
 ---
 
